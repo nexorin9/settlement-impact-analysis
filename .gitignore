@@ -1,0 +1,47 @@
+# ---- 凭据与本地配置 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 虚拟环境 ----
+venv/
+.venv/
+env/
+
+# ---- Python 运行时 ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- 运行时数据与日志 ----
+logs/
+data/
+out/
+*.log
+*.tmp
+*.temp
+
+# ---- Node / 其他栈（本轮不用，保留以防误提交）----
+node_modules/
+target/
+.next/
+.nuxt/
+coverage/
+
+# ---- 轮次元数据（不应进入项目仓库）----
+score.json
+task.json
+progress.txt
+
+# 注意：README 关注区块引用的二维码配图必须保留，不要写进本文件

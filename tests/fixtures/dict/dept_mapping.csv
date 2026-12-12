@@ -1,0 +1,8 @@
+mapping_kind,source_value,target_value,version,effective_from,basis_status,remark
+dept_code,心血管内科,H-XNK,v1,2026-01,inferred,院内自定
+dept_code,呼吸内科,H-HXK,v1,2026-01,inferred,院内自定
+dept_code,普外科,H-PWK,v1,2026-01,inferred,院内自定
+dept_code,普外科,H-PWK2,v1,2026-01,inferred,一对二歧义
+dept_code,肿瘤科,H-ZLK,v1,2026-01,inferred,院内自定
+dept_code,未知科室,H-UNK,v1,2026-01,inferred,反向一对多源
+dept_code,另一个名,H-UNK,v1,2026-01,inferred,反向一对多源

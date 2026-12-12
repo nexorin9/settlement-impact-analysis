@@ -1,0 +1,15 @@
+﻿mapping_kind,source_value,target_value,version,effective_from,basis_status,source_file
+14fee,床位费,5001,v1,2026-01,inferred,bridge_14fees.csv
+14fee,诊察费,5002,v1,2026-01,inferred,bridge_14fees.csv
+14fee,检查费,5003,v1,2026-01,inferred,bridge_14fees.csv
+14fee,化验费,5004,v1,2026-01,inferred,bridge_14fees.csv
+14fee,治疗费,5005,v1,2026-01,inferred,bridge_14fees.csv
+14fee,手术费,5006,v1,2026-01,inferred,bridge_14fees.csv
+14fee,护理费,5007,v1,2026-01,inferred,bridge_14fees.csv
+14fee,卫生材料费,5008,v1,2026-01,inferred,bridge_14fees.csv
+14fee,西药费,5009,v1,2026-01,inferred,bridge_14fees.csv
+14fee,中药饮片费,5010,v1,2026-01,inferred,bridge_14fees.csv
+14fee,中成药费,5011,v1,2026-01,inferred,bridge_14fees.csv
+14fee,一般诊疗费,5012,v1,2026-01,inferred,bridge_14fees.csv
+14fee,挂号费,5013,v1,2026-01,inferred,bridge_14fees.csv
+14fee,其他费,5014,v1,2026-01,inferred,bridge_14fees.csv

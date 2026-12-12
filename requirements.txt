@@ -1,0 +1,15 @@
+# 医保清算科室影响分析系统 —— 运行依赖
+# 运行时：Python 3.11（开发机上 3.11+ 可用；本轮实测使用 CPython 3.11.15）
+
+# --- 取数与解析 ---
+openpyxl>=3.1            # 清算反馈 xlsx：多表头 / 合并单元格
+httpx>=0.27              # 院内厂商正式接口 + 协作平台待办回写 + OpenAI-compatible 模型端点
+SQLAlchemy[asyncio]>=2.0 # HRP 只读视图连接（SELECT-only 校验在应用层）
+asyncpg>=0.29            # PostgreSQL 异步驱动（HRP 只读视图）
+
+# --- 桌面壳 ---
+PySide6>=6.6             # 托盘常驻 + 主窗口（GUI 相关任务才需要，纯 CLI 校验可暂不安装）
+
+# --- 开发与自检 ---
+pytest>=8.0
+pytest-asyncio>=0.23
